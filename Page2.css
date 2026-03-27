@@ -1,0 +1,25 @@
+body {
+    background-color: #5f84ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+.gift-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 350px;
+    margin: 100px auto 0 auto; /* top, horizontal auto, bottom */
+    padding: 30px;
+
+    background: linear-gradient(180deg, #1e00ff, #0000aa);
+    border-radius: 12px;
+
+    /* Neon glow */
+    box-shadow: 0 0 20px #ff00f2,
+                0 0 40px #ffffff,
+                0 0 60px #ffffff;
+}
