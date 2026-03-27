@@ -15,7 +15,7 @@ document.getElementById("login").onclick = function() {
     }
 
     // ✅ If valid Gmail and password, go to page2.html
-    window.location.href = "../Page2FrontEnd/page2.html";
+    window.location.href = "page2.html";
 };
 
 // Function to check for valid Gmail
